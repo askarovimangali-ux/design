@@ -1,0 +1,19 @@
+Update the existing light-themed React and Tailwind portfolio website. Add a striking new "Hero Section" at the very top, directly below the top navbar. This section must instantly communicate that this is a high-converting e-commerce product designer's portfolio. Do not change the overall light, near-white aesthetic of the site.
+
+1. Hero Section Layout:
+- Make it a prominent section with a 2-column layout on desktop, and a stacked 1-column layout on mobile.
+- Background: Keep it light, using a very soft, premium gradient (e.g., bg-gradient-to-br from-white to-gray-50).
+
+2. Left Column (Copy & Call-to-Action):
+- Badge: At the top, add a small, elegant pill-shaped badge containing a sparkle icon and the text: "✨ Дизайн, который приносит прибыль".
+- Main Headline: Use large, bold, modern typography (dark text). Text: "Превращаем обычные товары в абсолютных хитов продаж". Emphasize the words "хитов продаж" with a vibrant accent color gradient (e.g., from blue to purple). This modifies the reference copy to be unique.
+- Subtitle: Add a descriptive paragraph below the headline (text-gray-600). Text: "Даже самый лучший товар затеряется в поиске без цепляющего визуала. Я создаю сочную инфографику для маркетплейсов, которая пробивает баннерную слепоту и кратно увеличивает ваши заказы."
+- Buttons: Add a flex row of two action buttons. 
+  * Primary Button (Solid accent color): "Смотреть работы" (Must smooth-scroll to the Portfolio section).
+  * Secondary Button (Transparent with outline or just a text link with an arrow): "Узнать стоимость ->" (Must smooth-scroll to the Services section).
+
+3. Right Column (Interactive Visual Showcase):
+- Implement a visually engaging "Before & After" (До / После) image showcase.
+- Feature: If possible, create an interactive image comparison slider where the user can drag a handle to reveal the "After" image over the "Before" image. 
+- Alternative: If a slider component isn't feasible, create a stunning overlapping composition of two mockups. The back mockup labeled "ДО" (showing a dull, unedited product photo), and the front mockup labeled "ПОСЛЕ" (showing a bright, fully designed marketplace infographic card with fruits/splashes). 
+- Add soft rounded corners (rounded-2xl) and a clean drop shadow to the images to make them pop against the light background.

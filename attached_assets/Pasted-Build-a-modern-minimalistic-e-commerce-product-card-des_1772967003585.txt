@@ -1,0 +1,29 @@
+Build a modern, minimalistic e-commerce product card designer portfolio website with a light, near-white color palette and a top navbar that links to specific sections. The site must be fully desktop-friendly with sophisticated grid layouts, while also being mobile-responsive.
+
+1. Overall Aesthetic: Use clean lines, a simple dark-on-white typography, and soft, subtle shadows for card elements.
+
+2. Navigation Bar: Create a horizontal navbar at the top of the page. Left-align a text logo ("DESIGN.CO" or "PORFOLIO"). Right-align navigation links: "Работы", "Этапы", "Связь". Links should smooth-scroll to their respective sections.
+
+3. "Работы" Section:
+- Create a large, centered heading: "ПОСЛЕДНИЕ РАБОТЫ".
+- Build a responsive grid (e.g., 3 columns on desktop, 1-2 on mobile).
+- Fill it with 6 clean white product card placeholders, each featuring a high-quality product image (like cosmetics, electronics, home goods, clothes) and minimal descriptive text (using content from the reference images, translated to clean text). For example: "Скраб the act 300г", "МАСЛО финишное", "AIRPODS Max style", "ЛАМПА", "Гейм-наушники", "OVERSIZE футболка".
+
+4. "Этапы работы" Section:
+- Create a centered heading: "ЭТАПЫ РАБОТЫ".
+- Build a responsive layout for 6 steps (e.g., 2 horizontal rows of 3 steps on desktop, 1 vertical column on mobile).
+- Each step should be in a light gray or white numbered card with a small icon and minimal text:
+1. "Обговариваем ТЗ и сроки"
+2. "Предоплата 50%"
+3. "Согласование обложки"
+4. "Вношу правки (включены)"
+5. "Оставшиеся 50% оплаты"
+6. "Сдача файлов (png/jpeg)"
+
+5. "Связь" Section:
+- Create a centered heading: "СВЯЗЬ И ПРАЙС".
+- Use a 2-column layout on desktop, transitioning to vertical on mobile.
+- Left side: Include an image or illustration of a hand holding a phone, showing a clean price list interface ("ПРАЙС-ЛИСТ").
+- Right side: Include a large QR code placeholder, text "ОТСКАНИРУЙ, чтобы связаться со мной", and below it "ПРАЙС в тг-канале". Add a prominent blue button below labeled "ПЕРЕЙТИ В TELEGRAM" with a link placeholder.
+
+Make sure the entire layout flows vertically, starting with the navbar, and that all elements are well-aligned. Use modern fonts.
